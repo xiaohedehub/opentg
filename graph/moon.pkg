@@ -1,0 +1,11 @@
+import {
+  "moonbitlang/core/builtin",
+  "moonbitlang/core/array",
+  "moonbitlang/core/hashset",
+  "moonbitlang/core/deque",
+  "moonbitlang/core/test",
+}
+
+import {
+  "moonbitlang/core/test",
+} for "test"
