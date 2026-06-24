@@ -1,0 +1,8 @@
+import {
+  "moonbitlang/core/builtin",
+  "lws/moonbit-graph/graph",
+}
+
+import {
+  "moonbitlang/core/test",
+} for "test"
