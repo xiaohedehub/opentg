@@ -1,0 +1,16 @@
+import {
+  "moonbitlang/core/builtin",
+  "moonbitlang/core/array",
+  "moonbitlang/core/test",
+  "lws/moonbit-graph/graph",
+  "lws/moonbit-graph/generators",
+  "lws/moonbit-graph/traversal",
+  "lws/moonbit-graph/path",
+  "lws/moonbit-graph/connectivity",
+  "lws/moonbit-graph/mst",
+  "lws/moonbit-graph/flow",
+}
+
+import {
+  "moonbitlang/core/test",
+} for "test"
