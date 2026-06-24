@@ -3,3 +3,5 @@ _build/
 *.moon~*.mbti
 
 *.mbti
+
+*.mbti
