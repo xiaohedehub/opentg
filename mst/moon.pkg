@@ -5,8 +5,8 @@ import {
   "moonbitlang/core/hashset",
   "moonbitlang/core/result",
   "moonbitlang/core/test",
-  "lws/moonbit-graph/graph",
-  "lws/moonbit-graph/errors",
+  "xiaohedehub/opentg/graph",
+  "xiaohedehub/opentg/errors",
 }
 
 import {

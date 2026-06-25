@@ -1,4 +1,5 @@
 // Copyright 2026 International Digital Economy Academy
+// Copyright 2026 hym
 // SPDX-License-Identifier: Apache-2.0
 
 // Bridge and articulation point finding (Tarjan's algorithm).

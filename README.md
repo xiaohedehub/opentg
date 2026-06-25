@@ -9,14 +9,14 @@ Add to your `moon.mod`:
 
 ```moonbit
 dependencies {
-  "lws/moonbit-graph": "0.1.0"
+  "xiaohedehub/opentg": "0.1.0"
 }
 ```
 
 Or via CLI:
 
 ```bash
-moon add lws/moonbit-graph
+moon add xiaohedehub/opentg
 ```
 
 ## Quick Start

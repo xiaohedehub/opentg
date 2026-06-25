@@ -1,4 +1,5 @@
 // Copyright 2026 International Digital Economy Academy
+// Copyright 2026 hym
 // SPDX-License-Identifier: Apache-2.0
 
 // Kosaraju's SCC algorithm. Complexity: O(V + E)

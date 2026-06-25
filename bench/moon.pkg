@@ -2,13 +2,13 @@ import {
   "moonbitlang/core/builtin",
   "moonbitlang/core/array",
   "moonbitlang/core/test",
-  "lws/moonbit-graph/graph",
-  "lws/moonbit-graph/generators",
-  "lws/moonbit-graph/traversal",
-  "lws/moonbit-graph/path",
-  "lws/moonbit-graph/connectivity",
-  "lws/moonbit-graph/mst",
-  "lws/moonbit-graph/flow",
+  "xiaohedehub/opentg/graph",
+  "xiaohedehub/opentg/generators",
+  "xiaohedehub/opentg/traversal",
+  "xiaohedehub/opentg/path",
+  "xiaohedehub/opentg/connectivity",
+  "xiaohedehub/opentg/mst",
+  "xiaohedehub/opentg/flow",
 }
 
 import {

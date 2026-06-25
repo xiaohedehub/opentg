@@ -2,7 +2,7 @@
 
 ## v0.1.0 (2026-06-19)
 
-Initial release of lws/moonbit-graph.
+Initial release of xiaohedehub/opentg.
 
 ### Features
 - Graph data structure: directed/undirected with generic node/edge weights

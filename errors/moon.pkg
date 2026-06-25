@@ -1,6 +1,6 @@
 import {
   "moonbitlang/core/builtin",
-  "lws/moonbit-graph/graph",
+  "xiaohedehub/opentg/graph",
 }
 
 import {
